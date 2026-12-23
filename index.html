@@ -20,4 +20,48 @@ section{max-width:950px;margin:45px auto;padding:0 20px}
 section h2{color:#0f2a44;font-size:30px;margin-bottom:18px}
 .card{background:white;padding:28px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
 .skills span{display:inline-block;background:#eaf1ff;color:#1d4ed8;padding:9px 18px;margin:6px;border-radius:30px;font-weight:500}
-.projects{display
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.project{background:white;padding:26px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+.project h3{color:#0f2a44;margin-bottom:10px}
+.project a{color:#1d4ed8;font-weight:600;text-decoration:none}
+footer{background:#0f2a44;color:white;text-align:center;padding:28px;margin-top:60px}
+</style>
+</head>
+<body>
+<nav><b>Akshaya R</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<h1>Hi, I am Akshaya R</h1>
+<h2>Frontend Developer</h2>
+<p>I build clean, responsive and user-friendly websites using HTML, CSS and JavaScript.</p>
+<a class="btn" href="#projects">View My Projects</a>
+</div>
+<section id="about">
+<h2>About Me</h2>
+<div class="card"><p>I am a fresher Frontend Developer looking for an opportunity to start my career in web development. I enjoy building practical web applications and learning new technologies.</p></div>
+</section>
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="card skills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>Git</span><span>GitHub</span></div>
+</section>
+<section id="projects">
+<h2>My Projects</h2>
+<div class="projects">
+<div class="project">
+<h3>Expense Tracker App</h3>
+<p>A web application to track income, expenses and total balance with add and delete transaction features.</p><br>
+<a href="https://akshaya5712.github.io/expense-tracker-app/" target="_blank">View Live Project →</a>
+</div>
+<div class="project">
+<h3>To-Do List Application</h3>
+<p>A task management application to add, complete and delete daily tasks with a simple user interface.</p><br>
+<a href="https://akshaya5712.github.io/To-Do-List-Application/" target="_blank">View Live Project →</a>
+</div>
+</div>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<div class="card"><p><b>GitHub:</b> <a href="https://github.com/AKSHAYA5712" target="_blank">github.com/AKSHAYA5712</a></p></div>
+</section>
+<footer>© 2026 Akshaya R | Frontend Developer</footer>
+</body>
+</html>
